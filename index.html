@@ -1,18 +1,38 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <title>Lumi · 政策与协议</title>
-  <style>
-    body{margin:0;min-height:100svh;display:grid;place-items:center;background:#f3f5fb;color:#161b2b;font:16px/1.65 system-ui,sans-serif}
-    main{width:min(86%,32rem);box-sizing:border-box;background:white;border-radius:28px;padding:clamp(24px,6vw,44px);box-shadow:0 20px 70px #33406c0c}
-    strong{font-size:24px;letter-spacing:-1px;color:#465cca}
-    h1{font-size:26px;margin:32px 0 8px}
-    p{margin:0;color:#60687d}
-    @media(prefers-color-scheme:dark){body{background:#101116;color:#fafaff}main{background:#1b1d27}strong{color:#b3c3ff}p{color:#c0c6d9}}
-  </style>
-</head>
-<body><main><strong>Lumi</strong><h1>政策与协议</h1><p>隐私政策与用户服务协议正在整理中，发布后可在此查阅。</p></main></body>
-</html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, noarchive">
+<title>Lumi · 政策与协议</title>
+<style>
+:root{--bg:#f4f6fb;--paper:#fff;--fg:#171c2d;--sub:#525d77;--accent:#394fc3;--line:#dfe4f1;--soft:#eef1ff}
+@media(prefers-color-scheme:dark){:root{--bg:#101218;--paper:#191d27;--fg:#eef2ff;--sub:#b6c0d7;--accent:#b0bfff;--line:#32394a;--soft:#252d49}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,main,footer{width:min(92%,840px);margin:auto}header,nav,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 4px}a{color:var(--accent);text-underline-offset:4px}header a,footer a,aside a{text-decoration:none}a:hover{text-decoration:underline}
+nav,footer,.meta{font-size:14px;color:var(--sub)}[aria-current]{font-weight:700;text-decoration:underline}
+.brand{color:var(--fg);font-weight:720;font-size:23px;letter-spacing:-1px;display:flex;gap:10px;align-items:center}
+main{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:clamp(20px,5vw,56px)}
+h1,h2,h3{line-height:1.45}h1{font-size:clamp(27px,5vw,38px);margin:0 0 10px;letter-spacing:-.025em}h2{font-size:21px;margin:0 0 14px}h3{font-size:17px;margin:22px 0 5px}
+p{margin:8px 0 14px}section{border-top:1px solid var(--line);margin-top:28px;padding-top:26px;scroll-margin:20px}
+aside{background:var(--soft);padding:18px 21px;border-radius:16px;margin-top:22px}aside p{margin:0}
+.contents{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:9px 25px;font-size:15px}
+.num{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:10px;font-size:14px}li{margin:7px 0}ul{padding-left:22px}
+.card{display:block;padding:20px;border:1px solid var(--line);border-radius:18px;margin:17px 0;text-decoration:none;font-weight:bold;font-size:19px}
+.card span{display:block;font-size:15px;color:var(--sub);font-weight:400}.card:hover{background:var(--soft);text-decoration:none}
+@media(max-width:480px){header{padding:16px 2px}nav{gap:10px;font-size:13px}main{border-radius:19px}h2{font-size:19px}}
+@media print{header,footer,.contents{display:none}main{width:100%;border:0;padding:0}h2,h3{break-after:avoid}}
+</style></head>
+<body id="top">
+<header><a class="brand" href="./index.html"><svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#1c2240"/><circle cx="25" cy="11" r="4" fill="#eff5ff"/><path d="M5 25Q13 10 21 21T35 18Q24 40 5 25" fill="#798ffc"/><path d="M5 25Q15 31 35 17Q24 40 5 25" fill="#c6deff"/></svg>Lumi</a><nav><a href="./privacy.html">隐私政策</a><a href="./terms.html">用户服务协议</a></nav></header>
+<main><h1>政策与协议</h1>
+<div class="meta">Android 体验版 0.8.1　·　更新及生效日期 2026 年 12 月 22 日</div>
+<p class="meta">开发者及运营者　Lumi开发团队<br>联系邮箱　<a href="mailto:2656724719@qq.com">2656724719@qq.com</a></p>
+<aside><p>Lumi 是一款个人生活助理。当前版本完全免费，无广告、无应用内购买。你可以直接阅读以下文件，无需登录。</p></aside>
+
+
+<a class="card" href="./privacy.html">隐私政策　↗<span>了解本机记录、云端识别、系统权限和数据删除方式。</span></a><a class="card" href="./terms.html">用户服务协议　↗<span>查看服务范围、免费使用条件、提醒与估算的限制。</span></a>
+</main><footer><nav><a href="./privacy.html">隐私政策</a><a href="./terms.html">用户服务协议</a></nav><a href="#top">返回顶部 ↑</a></footer></body></html>
